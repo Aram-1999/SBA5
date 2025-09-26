@@ -14,12 +14,12 @@
         <label for="post-title">Title</label>
         <br>
         <input id="post-title" type="text" required>
-        <span id="title-error"></span>
+        <span class="error-style" id="title-error"></span>
         <br>
         <label for="blog-content">Content</label>
         <br>
         <textarea name="blog-content" id="blog-content" maxlength="200" required></textarea>
-        <span id="content-error"></span>
+        <span class="error-style" id="content-error"></span>
         <br>
         <button type='submit'>Create a Post!</button>
     </form>
@@ -28,14 +28,15 @@
         <h2>Blog posts</h2>
         <form class="form-edit-bp" novalidate>
             <input class="edit-input" type="text" required>
-            <span class="input-error"></span>
+            <span class="input-error error-style"></span>
             <textarea class="edit-textarea" maxlength="200" required></textarea>
-            <span class="textarea-error"></span>
+            <span class="textarea-error error-style"></span>
             <button class="btn-save">Save</button>
         </form>
         <div data-id="-1" style="display:none">
             <h3></h3>
             <p></p>
+            <hr>
             <button class="btn-delete">Delete</button>
             <button class="btn-edit">Edit</button>
         </div>
